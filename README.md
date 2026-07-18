@@ -1,6 +1,7 @@
 # Calculator (Java Swing)
 
 Calculadora de escritorio inspirada en el diseño de la app de iOS, construida con Java Swing.
+![Captura de la calculadora](imagenes/Calculator%20preview.png)
 
 ## Características
 
